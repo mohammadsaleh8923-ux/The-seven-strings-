@@ -1,0 +1,5 @@
+{
+  "name": "Limitless Chat Studio",
+  "description": "A highly customizable, developer-grade chat interface using Google Gemini. Features advanced system instruction tuning, model parameter controls, and real-time streaming response visualization.",
+  "requestFramePermissions": []
+}
